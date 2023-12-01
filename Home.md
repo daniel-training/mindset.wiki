@@ -1,5 +1,4 @@
 # Mindset - (Carol S. Dweck)
-**NOTE**: ¿Qué? **/** ¿Como funciona? **/** ¿Por qué? ¿Para qué?
 
 | **Concepto** | **Descripción** | **Pareto** |
 |---|---|---|
@@ -13,26 +12,3 @@
 | **¿Que te impide cambiar tú mentalidad?**| - Requiere **abandonar** el **yo**, el **ego**, la identidad que te ha servido para tu autoestima. <br />- Emplaza **abrazar** todo lo que te parece **amenazador**, los retos, críticas, esfuerzo.| Abandona el "yo soy" y abraza el esfuerzo y los retos. |
 | **¿Cómo cambiar?** | - Ante la amenaza o impedimento, traza un plan **concreto** (CUANDO, COMO, DONDE). Este nivel de detalle garantiza el seguimiento y la ejecución. <br /> - Abandona la idea de que eres superior.<br /> - Abraza la idea de que las personas destacan por su compromiso y esfuerzo.<br /> - Mantén la constancia.| **SE PUEDE CAMBIAR LA MENTALIDAD**|
 
-
-
-
-
-<br /><br /><br /><br />
-NOTE: versión inicial ...
-# Mindset - (Carol S. Dweck)
-
-## Concepto
-
-Análisis de creencias y mentalidades.
-
-
-## Descripción
-
-**Mentalidad fija:** talento innato, ego, "yo", juzgan/juzgados, miedo, víctimas.
-
-**Mentalidad de crecimiento:** orientado al esfuerzo, problemas bienvenidos, mejora continua, autodesarrollo, automotivación.
-
-
-## Pareto
-
-¿Que te impide cambiar tú mentalidad?
